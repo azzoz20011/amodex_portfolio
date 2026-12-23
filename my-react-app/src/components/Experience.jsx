@@ -1,0 +1,4 @@
+function Experience() {
+  return <section className="section experience-section" id="experience"><div className="container experience-grid"><div className="experience-heading"><p className="eyebrow"><span/> Industry experience</p><h2>Experience that understands your manufacturing needs.</h2></div><div className="experience-copy"><p>With hands-on experience in procurement, contracts, warehousing, and logistics across the plastics and packaging industries, we bring practical expertise to your operational needs and everyday business decisions.</p><p className="experience-callout">Tell us what you need, and together we will identify the right next step.</p><a className="button button--dark" href="https://wa.me/" target="_blank" rel="noreferrer">Contact us on WhatsApp</a></div></div></section>
+}
+export default Experience

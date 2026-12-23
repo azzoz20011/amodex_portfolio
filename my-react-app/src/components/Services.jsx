@@ -1,0 +1,10 @@
+import ServiceCard from './ServiceCard'
+const services = [
+  {icon:'logistics', kicker:'Movement & storage', title:'Logistics Solutions', description:'We coordinate sea freight, land transportation, and warehousing requirements with suitable service providers, while facilitating opportunities to buy and sell industrial scrap.', tags:['Sea Freight','Land Transportation','Warehousing','Industrial Scrap'], buttonLabel:'Request a service quote', service:'Logistics solutions'},
+  {icon:'materials', kicker:'Plastics sourcing', title:'Raw Materials', description:'Access reliable sources of plastic raw materials, obtain quotations based on your specifications and quantities, and coordinate effectively between manufacturers and suppliers.', tags:['PET','HDPE','LDPE','PP','PS'], buttonLabel:'Submit a material request', service:'Plastic raw materials'},
+  {icon:'consulting', kicker:'Operational insight', title:'Procurement Consulting', description:'Evaluate supplier quotations, optimize procurement and inventory, review shipping and import costs, and coordinate with specialists on customs requirements and duties.', tags:['Supplier Evaluation','Inventory Optimization','Cost Review'], buttonLabel:'Request a consultation', service:'Procurement consulting'},
+]
+function Services({ onRequest }) {
+  return <section className="section services-section" id="services"><div className="container"><div className="section-heading"><div><p className="eyebrow"><span/> What we do</p><h2>Support across the supply cycle.</h2></div><p>Focused, practical coordination for manufacturers and corporate buyers—from the first requirement through to delivery and operational review.</p></div><div className="services-grid">{services.map(service => <ServiceCard key={service.title} {...service} onRequest={onRequest}/>)}</div><p className="disclaimer">Services are coordinated and carried out through suitable specialized service providers according to each requirement.</p></div></section>
+}
+export default Services
